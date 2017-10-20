@@ -18,14 +18,15 @@ Before we release 1.0 production, we need:
 
 ### Accessibility remediation web tool
 
-Produce a web application to enable by-hand accessibility remediation of EPUB. A roadmap for that tool would include, at a minimum:
+Produce a web application to enable by-hand accessibility remediation of EPUB. A roadmap for that tool could include:
 
 * Show all images in the EPUB, with some context. Show any present alt text. Allow the user to modify the alt text, add a longdesc, mark as decorative, or remove the image from the publication.
 * A wizard for creating accessibility metadata, accounting for any accessibility metadata which is already present.
 * A tool to touch up any text or HTML.
 * A tool to touch up any headings or footers.
 * A tool to create table captions.
-* A MathML creation/markup tool.
+* A MathML creation/markup tool, perhaps in coordination with Benetech's MathML Cloud.
+* A tool to interact with existing pilot projects based on image descriptions in the cloud, working with companies such as Benetech.
 
 A tool to touch up reading order (aside from direct text/HTML editing) would be more complex but would be very useful.
 
@@ -70,6 +71,10 @@ Can we do anything useful with  the ABBYY character confidence metadata? Perhaps
 ### Extract some functionality into a standalone module
 
 It was mentioned that some of the header/footer detection code might be useful in other contexts, such as PDF. Identify all of the non-Epub specific logic and see if it useful enough to into separate modules.
+
+### Internet Archive accessibility levels
+
+Formally define Internet archive levels of accessibility, document them clearly and publicly, and refer to them in the accessibility metadata.
 
 ### Internationalization
 
