@@ -6,13 +6,14 @@ This is the product roadmap for the ABBYY-to-EPUB3 module. Most of this roadmap 
 
 Before we release 1.0 production, we need:
 
-* **Tests**: [for the EpubVerify class](https://github.com/deborahgu/abbyy-to-epub3/issues/12), <s>[for the Ebook class](https://github.com/deborahgu/abbyy-to-epub3/issues/4)</s> ✔️, and <s>[for the AbbyParser class](https://github.com/deborahgu/abbyy-to-epub3/issues/3)</s> ✔️.
+Tests, disclaimer boilerplate, and any  remaining open [1.0 issues](https://github.com/deborahgu/abbyy-to-epub3/milestone/1).
 
 ## 1.1
 
-* [identify and strip enf of line hyphens](https://github.com/deborahgu/abbyy-to-epub3/issues/11)
+* [identify and strip end of line hyphens](https://github.com/deborahgu/abbyy-to-epub3/issues/11)
 * [continue to integrate daisy Ace for accessibility testing](https://github.com/deborahgu/abbyy-to-epub3/issues/2)
 * Improve documentation, (note the complete absence of documentation about command line options). 
+* Any remaining open [1.1 issues](https://github.com/deborahgu/abbyy-to-epub3/milestone/1.1)
 
 ## Future directions
 
