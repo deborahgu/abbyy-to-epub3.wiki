@@ -6,7 +6,7 @@ This is the product roadmap for the ABBYY-to-EPUB3 module. Most of this roadmap 
 
 Before we release 1.0 production, we need:
 
-* **Tests**: [for the EpubVerify class](https://github.com/deborahgu/abbyy-to-epub3/issues/12), [for the Ebook class](https://github.com/deborahgu/abbyy-to-epub3/issues/4), and [for the AbbyParser class](https://github.com/deborahgu/abbyy-to-epub3/issues/3).
+* **Tests**: [for the EpubVerify class](https://github.com/deborahgu/abbyy-to-epub3/issues/12), <s>[for the Ebook class](https://github.com/deborahgu/abbyy-to-epub3/issues/4)<s> ✔️, and [for the AbbyParser class](https://github.com/deborahgu/abbyy-to-epub3/issues/3).
 
 ## 1.1
 
