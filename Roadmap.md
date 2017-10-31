@@ -13,7 +13,7 @@ Tests, disclaimer boilerplate, and any  remaining open [1.0 issues](https://gith
 * [identify and strip end of line hyphens](https://github.com/deborahgu/abbyy-to-epub3/issues/11)
 * [continue to integrate daisy Ace for accessibility testing](https://github.com/deborahgu/abbyy-to-epub3/issues/2)
 * Improve documentation, (note the complete absence of documentation about command line options). 
-* Any remaining open [1.1 issues](https://github.com/deborahgu/abbyy-to-epub3/milestone/1.1)
+* Any remaining open [1.1 issues](https://github.com/deborahgu/abbyy-to-epub3/milestone/2)
 
 ## Future directions
 
